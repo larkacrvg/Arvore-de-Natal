@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minha árvore de Natal Minecraft 3D</title>
+  <meta name="description" content="Cartão de Natal interativo em 3D estilo Minecraft: acenda as luzes e toque nas bolas para ver as lembranças.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="luzes-apagadas">
+
+  <header class="topo">
+    <h1>Feliz Natal!</h1>
+    <p class="mensagem">Acenda as luzes e toque nas BOLAS para reviver lembranças especiais, que o Natal ilumine cada buraco da sua casa, que não falte peru na sua boca. Com carinhos, Karla.</p>
+    <p class="contagem" id="contagem"></p>
+  </header>
+
+  <main class="palco">
+    <div class="cena" id="cena">
+      <canvas id="canvas" role="img"
+        aria-label="Árvore de Natal em blocos, estilo Minecraft, com enfeites redondos que guardam fotografias. Arraste para girar e toque num enfeite para ampliar a foto."></canvas>
+      <p class="aviso" id="aviso" hidden>Seu navegador não conseguiu iniciar o modo 3D (WebGL). Use as miniaturas abaixo para ver as lembranças.</p>
+    </div>
+  </main>
+
+  <section class="painel" aria-label="Controles">
+    <div class="controles">
+      <button type="button" id="btnLuzes" class="btn destaque" aria-pressed="false">💡 Acender as luzes</button>
+      <button type="button" id="btnNeve" class="btn" aria-pressed="true">❄️ Neve</button>
+      <button type="button" id="btnGirar" class="btn" aria-pressed="true"> Girar sozinha</button>
+      <button type="button" id="btnCentralizar" class="btn">Centralizar</button>
+    </div>
+    <nav class="lembrancas" id="lembrancas" aria-label="Lembranças da árvore"></nav>
+    <p class="dica">Arraste para girar · role ou use dois dedos para aproximar · toque num enfeite para ver a foto</p>
+  </section>
+
+  <footer class="rodape">
+    <p>Criado por <strong id="autor">Karla Monteiro</strong> · Projeto Individual SENAC TI</p>
+  </footer>
+
+  <dialog id="modal" aria-labelledby="modalLegenda">
+    <figure>
+      <img id="modalImg" src="" alt="">
+      <figcaption id="modalLegenda"></figcaption>
+    </figure>
+    <button type="button" class="btn fechar" id="btnFechar" autofocus>Fechar</button>
+  </dialog>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
